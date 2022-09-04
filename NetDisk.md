@@ -1,0 +1,1 @@
+Test whether this *Wiki* is able to do as a netdisk.
